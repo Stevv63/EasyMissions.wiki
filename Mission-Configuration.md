@@ -1,5 +1,3 @@
-# Mission Configuration
-
 This explains how to use mission configurations and what options are available for creating missions.
 
 ## Layout of a Mission Config
