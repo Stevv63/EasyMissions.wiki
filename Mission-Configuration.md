@@ -99,7 +99,7 @@ For when a player disenchants an item using a **Grindstone**.
 
 #### `enchant`
 For when a player enchants an item in an **Enchanting Table** or via an **Anvil**.
-*   **Targets:** It allows you to specify an [Enchant's](https://jd.papermc.io/paper/1.21.11/org/bukkit/enchantments/Enchantment.html) Namespaced Key (e.g., `minecraft:sharpness`, `minecraft:fortune`) you may also use the name of the enchant only like 'sharpness'.
+*   **Targets:** It allows you to specify an [Enchant's](https://jd.papermc.io/paper/1.21.11/org/bukkit/enchantments/Enchantment.html) Namespaced Key (e.g., `minecraft:sharpness`, `minecraft:fortune`) you may also use the name of the enchant only like `sharpness`.
 *   **Progress:** Counts 1 point per application of the enchant.
 
 #### `complex_enchant`
