@@ -10,4 +10,7 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 ---
 
 ### Config documentation
-**UNFINISHED**
+
+**[A list of mission types](https://github.com/Stevv63/EasyMissions/wiki/A-list-of-mission-types)**
+
+**[Mission Configuration](https://github.com/Stevv63/EasyMissions/wiki/Mission-Configuration)**
