@@ -6,6 +6,9 @@ The placeholders are:
 
 - **\<uuid>** The UUID of the mission, e.g. `0942edfe-4ad5-4053-b0d0-7174120014fb`
 - **\<type>** The type of the mission, e.g. `break`
+- **\<type_cap>** The type of the mission, e.g. `break` but with it's first letter capitalized. Useful for titles
+- **\<category>** The category of the mission, e.g. `easy`
+- **\<category_cap>** The category of the mission, e.g. `easy` but with it's first letter capitalized. Useful for titles
 - **\<task>** A short description of what the objective of the mission is, e.g. `Mine stone`
 - **\<progress>** The progress of the mission, e.g. `50`
 - **\<requirement>** The required progress needed for the mission to be completed, e.g. `100`
