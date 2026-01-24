@@ -35,7 +35,7 @@ mine_ores: # Mission top-level key
   blacklisted_worlds: [ "world_the_nether" ] # Worlds that this mission will not progress on.
   targets: # section to specify conditions for mission to progress, what you can have depends on the chosen type
     materials:
-      - "*_ORE" # wildcard for any block ending with stone, you can also use exact names like STONE or COBBLESTONE
+      - "*_ORE" # wildcard for any block ending with ore, you can also use exact names like DIAMOND_ORE
 
   # Custom options are additional settings for your mission config, other plugins can add their own options for you
   # An existing option is the permission one, it makes the mission only work for that permission or if you have one of the permissions
