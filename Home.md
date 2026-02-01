@@ -1,8 +1,6 @@
 Welcome to the EasyMissions wiki! Here will be the sections that will explain everything in detail for you, such as the config, the API, and other things in detail.
 
----
-
-### API documentation
+## API documentation
 **UNFINISHED**
 
 [Working with events](https://github.com/Stevv63/EasyMissions/wiki/API-%7C-Working-with-events)
@@ -14,7 +12,7 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 
 ---
 
-### Config documentation
+## Config documentation
 **UNFINISHED**
 
 [List of placeholders](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Placeholders)
