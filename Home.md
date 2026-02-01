@@ -17,6 +17,6 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 ### Config documentation
 **UNFINISHED**
 
-**[A list of placeholders](https://github.com/Stevv63/EasyMissions/wiki/Placeholders)**
+**[List of placeholders](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Placeholders)**
 
-**[Mission Configuration](https://github.com/Stevv63/EasyMissions/wiki/Mission-Configuration)**
+**[Example mission](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Example-mission)**
