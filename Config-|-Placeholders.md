@@ -9,7 +9,7 @@ The placeholders are:
 - **\<type_cap>** The type of the mission, e.g. `break` but with its first letter capitalized. Useful for titles
 - **\<category>** The category of the mission, e.g. `easy`
 - **\<category_cap>** The category of the mission, e.g. `easy` but with its first letter capitalized. Useful for titles
-- **\<task>** A short description of what the objective of the mission is, e.g. `Mine stone`
+- **\<task>** A short description of what the objective of the mission is, e.g. `Mine stone`, can contains other placeholders from here
 - **\<progress>** The progress of the mission, e.g. `50`
 - **\<requirement>** The required progress needed for the mission to be completed, e.g. `100`
 - **\<percentage>** The completion percentage of the mission, e.g. `50`
