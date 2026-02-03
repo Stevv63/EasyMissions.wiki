@@ -10,7 +10,7 @@ The advantage of matchers is consistency. For example, the `kill`, `damage`, and
 
 This means that once you learn how to define requirements using a matcher, you can copy paste that to any other type that also uses that matcher!
 
-A list of and documentation for each matcher available will be here:
+Documentation for each matcher available will be here:
 
 ---
 
