@@ -14,4 +14,6 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 
 [List of placeholders](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Placeholders)
 
+[Misson types and data matchers](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Mission-types-&-Matchers)
+
 [Example mission](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Example-mission)
