@@ -25,6 +25,7 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 
 Ranges are simple, `min-max` (inclusive) but they come with some syntax sugar for your readability such as:
 
+- **No range at all (any)** in most cases with ranges with the only exception being `requirement_range` in a mission config, not having a range will default to any range
 - **Single number range** you can make the range just `1` and the range will be limited to 1 instead of `1-1`
 - **Not smaller than range** you can make the range `5+` instead of `5-9999` and it'll be limited to any number that is 5 or bigger
 - **Not bigger than range** you can make the range `-5` instead of `0-5` and it'll be limited from 0 to 5
