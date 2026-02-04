@@ -55,16 +55,23 @@ Used in missions like `kill`, `breed`, `tame`, `milk`, `shear`.
 | Key | Type | Description |
 | :-- | :-- | :-- |
 | `types` | List | A list of [EntityTypes](https://jd.papermc.io/paper/1.21.11/org/bukkit/entity/EntityType.html) (e.g., `ZOMBIE`, `PIG`). Supports wildcards. |
+| `equipment` | Section | A sub section to match equipment (armor, offhand, mainhand) on the entity with [Item Matchers](#item-matcher) 
 | `baby` | True/false | If `true`, only matches babies. |
 | `adult` | True/false | If `true`, only matches adults. |
 | `monster` | True/false | If `true`, only matches hostile mobs (Monsters). |
 | `pdc` | List | A list of [PDC](https://docs.papermc.io/paper/dev/pdc/) keys the entity must have (e.g., `plugin:cool_entity`). |
 
+**Equipment Sub Section:**
+You have 6 available sections for different types of equipment, all of them are [Item Matcher](#item-matcher) sections which means you don't need the `item` section 
+*   Available sections: `mainhand` for the item the entity is holding, `offhand`, `helmet`, `chestplate`, `leggings`, `boots` 
+
 **Example:**
 ```yaml
   entity:
-    types: ["SHEEP", "COW"]
-    baby: true
+    equipment: # equipment section here
+      helmet: # item matcher for the helmet on the entities head
+        materials: [ "*_HELMET" ] # wildcard for any helmet, thus the entity must be wearing any helmet for it to progress
+    types: ["PLAYER", "ZOMBIE"] # Player or zombie, both of which can wear armor and hold items
 ```
 
 ---
@@ -303,6 +310,7 @@ targets:
 *   **Config:**
     *   `entity`: [Entity Matcher](#entity-matcher) for victim.
     *   `item`: [Item Matcher](#item-matcher) for item used.
+    *   `drops`: Section to add your own [Item Matchers](#item-matcher) in, just create a section within.
 
 **Example:**
 ```yaml
@@ -312,7 +320,14 @@ targets:
     types: ["ZOMBIE", "SKELETON"]
   item:
     materials: ["*_SWORD"] # Must use a sword
+
+  drops:
+    1: # this can be anything, for clarity we make it 1
+      materials: [ "BONE" ]
+    2: # and here comes 2
+      materials: [ "ROTTEN_FLESH" ]
 ```
+> NOTE: The `drops` matchers require that each matcher specified matches at least one item for the mission to progress
 
 <br>
 
