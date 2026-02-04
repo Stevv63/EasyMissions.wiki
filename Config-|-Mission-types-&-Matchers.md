@@ -22,7 +22,7 @@ To use in a type begin by adding an `item` section and add any of the options be
 | Key | Type | Description |
 | :-- | :-- | :-- |
 | `materials` | List | A list of [materials](https://jd.papermc.io/paper/1.21.11/org/bukkit/Material.html#enum-constant-summary) (e.g., `DIAMOND_SWORD`). Supports wildcards (e.g., `*_LOG`). |
-| `amount` | Range | A quantity range (e.g., `10`, `5-10`, `10+`, `-10`). Refer to [Range tricks]() for more |
+| `amount` | Range | A quantity range (e.g., `10`, `5-10`, `10+`, `-10`). Refer to [Range tricks](https://github.com/Stevv63/EasyMissions/wiki#range-tricks) for more |
 | `potion_types` | List | For potions. The [PotionType](https://jd.papermc.io/paper/1.21.11/org/bukkit/potion/PotionType.html) (e.g., `STRONG_HEALING`). Supports wildcards (e.g., `*HEALING`). |
 | `enchants` | Section | A sub section to match specific [enchantments](https://jd.papermc.io/paper/1.21.11/org/bukkit/enchantments/Enchantment.html) and their level ranges. |
 | `pdc` | List | A list of [PDC](https://docs.papermc.io/paper/dev/pdc/) keys the item must have (e.g., `plugin:cool_item`). |
@@ -42,6 +42,9 @@ You can specify enchantments and their level ranges, you may also use wildcards 
       sharpness: 5 # must be 5, no less nor more
       *protection: # wildcard for all protections, no range set, will accept any level
       fire_aspect: 2+ # any number above 2
+      
+      # TIP: setting an enchants range to 0 will prevent any item with that enchant from progressing, blacklisting it
+      # mending: 0 # now any item with mending will not progress!
 ```
 
 ---
