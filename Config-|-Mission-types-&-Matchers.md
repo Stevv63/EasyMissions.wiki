@@ -17,7 +17,7 @@ Documentation for each matcher available will be here:
 ### Item Matcher
 Matches an item (ItemStack). Is used in: `craft`, `enchant`, `fish`, `brew`, `kill` (weapon), `damage` (weapon), etc. 
 
-To use in a type begin by adding an `item` section and add any of the options below if you wish:
+To use in a type begin by adding an `item` section (or the expected section for your type) and add any of the options below if you wish:
 
 | Key | Type | Description |
 | :-- | :-- | :-- |
