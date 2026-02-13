@@ -80,7 +80,9 @@ taming:
 
 #### Setting the Task Description
 
-Our mission now works fine and will progress when we use it, but only us know what we need to do to progress and how many times do we need to do it, so we have to define our own `task` which includes the requirement
+Our mission now works fine and will progress when we use it, but only us know what we need to do to progress and how many times do we need to do it. 
+
+To fix that we have to define our own `task` and include the requirement placeholder, we can find the list of placeholders [**here**](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Placeholders)
 
 The `default_easy` config uses the `<task>` placeholder in its lore. We only need to define what that text says so the player knows what to do and it will appear nicely in the final item's lore.
 
