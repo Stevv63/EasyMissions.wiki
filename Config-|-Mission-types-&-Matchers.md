@@ -22,6 +22,7 @@ To use in a type begin by adding an `item` section (or the expected section for 
 | Key | Type | Description |
 | :-- | :-- | :-- |
 | `materials` | List | A list of [materials](https://jd.papermc.io/paper/1.21.11/org/bukkit/Material.html#enum-constant-summary) (e.g., `DIAMOND_SWORD`). Supports wildcards (e.g., `*_LOG`). |
+| `item_models` | List | A list of [item models](https://minecraft.wiki/w/Items_model_definition) that the item can have. |
 | `amount` | Range | A quantity range (e.g., `10`, `5-10`, `10+`, `-10`). Refer to [Range tricks](https://github.com/Stevv63/EasyMissions/wiki#range-tricks) for more |
 | `potion_types` | List | For potions. The [PotionType](https://jd.papermc.io/paper/1.21.11/org/bukkit/potion/PotionType.html) (e.g., `STRONG_HEALING`). Supports wildcards (e.g., `*HEALING`). |
 | `enchants` | Section | A sub section to match specific [enchantments](https://jd.papermc.io/paper/1.21.11/org/bukkit/enchantments/Enchantment.html) and their level ranges. |
