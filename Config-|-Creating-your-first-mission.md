@@ -25,7 +25,7 @@ Each default has its own display defaults and rewards, we can tell the plugin wh
 default: default_easy
 ```
 
-Or we can also not specify a default, which in this case it will the default default shown above.
+Or we can also not specify a default, which in this case the plugin will use the default default shown above.
 
 We will make our mission easy so we will use the `default_easy` default
 
