@@ -3,7 +3,7 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 ## API documentation
 **UNFINISHED**
 
-[Working with events](https://github.com/Stevv63/EasyMissions/wiki/API-%7C-Working-with-events)
+[Events](https://github.com/Stevv63/EasyMissions/wiki/API-%7C-Events)
 
 [Your first custom option](https://github.com/Stevv63/EasyMissions/wiki/API-%7C-Your-first-custom-option)
 
