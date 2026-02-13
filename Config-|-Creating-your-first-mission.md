@@ -1,6 +1,6 @@
 Assuming you've read the **[example mission](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Example-mission)**. you should know enough about mission creation to begin, time to make your own working mission! 
 
-First we must create (or use an existing) **.yml** file to add our mission in.
+First we must create (or use an existing) **.yml** file inside our `missions` directory to add our mission in.
 
 Lets begin by giving our mission a key (name), we will call it `taming`
 
