@@ -19,7 +19,7 @@ EasyMissions provides 4 defaults for you in the `defaults.yml`:
 - **default_medium**: the default for medium missions
 - **default_hard**: the default for hard missions
 
-Each default has its own display defaults and rewards, we can specify a default like this inside of our mission:
+Each default has its own display defaults and rewards, we can tell the plugin which default we want to use like this inside of our mission:
 
 ```yaml
 default: default_easy
