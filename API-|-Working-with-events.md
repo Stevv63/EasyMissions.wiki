@@ -1,4 +1,4 @@
-EasyMissions has **2** events that allow you to listen to mission progress and reward claiming. Both events extend `EasyMissionsEvent`, meaning thus, both provide access to the **Player** the event is fired for, the **Mission** object involved, and the **ItemStack** representing the mission item.
+EasyMissions has **3** events that allow you to listen to mission progress and reward claiming and item creation. All events extend `EasyMissionsEvent`, meaning thus, both provide access to the **Player** the event is fired for, the **Mission** object involved, and the **ItemStack** representing the mission item.
 
 > Note: modification made to the Mission object in the events will not be saved to the item unless you do it manually, to save them you'll have to call API method `updateMissionData` with the new mission object
 
@@ -38,3 +38,21 @@ Fired when a player interacts with a **completed** mission item to claim their r
     *   *Note:* The placeholders (like `<player>`) are processed for you.
 *   **Cancel:** Use `setCancelled(true)` to stop the player from claiming. This means the item will not be removed from their inventory.
 
+---
+
+### 3. MissionCreateEvent
+Fired whenever a mission is generated through plugin commands (like `/easymissions give` or `/easymissions random`). This event does **not** fire when missions are created manually via the API methods.
+
+*   **Cancellable:** Yes
+
+#### What you can get:
+*   `getSource()`: The `Source` enum indicating how the mission was generated (e.g., `GIVE`, `RANDOM`, `RANDOM_CATEGORY`).
+*   `getMissionConfig()`: The `MissionConfig` object containing the configuration data for the mission being created.
+*   `getMission()`: The `Mission` data object.
+*   `getMissionItem()`: The `ItemStack` that will be given to the player.
+
+#### What you can do:
+*   **Cancel:** Use `setCancelled(true)` to prevent the mission from being created and given to the player.
+
+#### Note:
+This event fires **before** the item is added to the player's inventory. This allows you to inspect the mission or deny specific players from receiving specific mission categories via commands.
