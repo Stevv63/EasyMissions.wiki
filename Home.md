@@ -9,6 +9,8 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 
 [Your first custom type](https://github.com/Stevv63/EasyMissions/wiki/API-%7C-Your-first-custom-type)
 
+[Creating your own defaults](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Creating-your-own-defaults)
+
 ## Config documentation
 **UNFINISHED**
 
