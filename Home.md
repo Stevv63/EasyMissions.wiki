@@ -18,6 +18,7 @@ Welcome to the EasyMissions wiki! Here will be the sections that will explain ev
 
 [Example mission](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Example-mission)
 
+[Creating your first mission](https://github.com/Stevv63/EasyMissions/wiki/Config-%7C-Creating-your-first-mission)
 
 ## Other
 
